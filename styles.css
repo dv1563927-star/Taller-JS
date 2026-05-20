@@ -1,0 +1,188 @@
+.container{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 40px;
+}
+
+/*Fondo y color*/
+body {
+  font-family: Arial;
+  padding: 20px;
+  height:100%;
+  margin:0; 
+  background: #071029
+}
+
+/*CONTENEDOR DONDE ESTA EL CARRITO*/
+.app{ 
+  max-width:1100px; 
+  margin:28px auto; 
+  padding:20px; }
+
+
+/*encabezado*/
+header{
+  display:flex; 
+  align-items:center; 
+  justify-content:space-between; 
+  gap:16px; 
+  padding:20px 32px; 
+}
+header h1{ 
+  color:#fff; 
+  margin:0; 
+  font-size:20px; 
+}
+
+header p{ 
+  color: #fff;
+  font-size:13px; 
+  opacity:0.8 
+}
+ 
+/* TABLA */
+ 
+.agre{
+  text-align: center;
+  background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01));
+  box-shadow: 0 10px 30px rgba(174, 179, 202, 0.6);
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.agre h1{
+  color: #fff;
+}
+ 
+
+/* BOTONES */
+button {
+  margin: 5px;
+  cursor: pointer;
+}
+
+ #btnNuevo{
+  background: linear-gradient(90deg,#3b82f6,#06b6d4);
+   color:#042; padding:10px 14px; border-radius:8px; 
+   border:none; 
+   cursor:pointer; 
+   font-weight:600 }
+ 
+/* ===========================
+   MODAL (EVENTO UI)
+   =========================== */
+ 
+.modal {
+  display: none; /* oculto por defecto */
+  position: fixed; /* se fija en toda la pantalla */
+  inset: 0; /* top:0 right:0 bottom:0 left:0 (ocupa todo) */
+  background: rgba(0,0,0,0.6);
+ 
+  justify-content: center;
+  align-items: center;
+}
+ 
+/* apertura del modal */
+.modal.show {
+  display: flex; /* activa flexbox para centrar contenido */
+}
+ 
+/* caja */
+.modal-content {
+  background: white;
+  padding: 20px;
+  max-width: 520px;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+ 
+  animation: fadeIn 0.2s ease-in-out;
+}
+ 
+
+/* evento visual extra (UX feedback) */
+@keyframes fadeIn {
+  from { transform: scale(0.9); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+/* Modal form layout */
+.modal-content form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.modal-content h2{
+  color: #000000;
+  text-align: center;
+  padding: 10px;
+}
+
+.modal-content p{
+  color: #000000;
+  text-align: center;
+
+}
+
+/* Inputs, textarea and file (simple, estándar) */
+.modal-content input,
+.modal-content textarea {
+  width: 90%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  background: #fff;
+  color: #111;
+  font-size: 14px;
+}
+
+/* file input: apariencia sencilla */
+.modal-content input[type="file"] {
+  padding: 8px;
+  border: 1px dashed #e5e7eb;
+  background: #fafafa;
+}
+
+/* foco accesible y claro */
+.modal-content input:focus,
+.modal-content textarea:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 6px 18px rgba(59,130,246,0.12);
+}
+
+/* Contenedor de acciones (botones) */
+.modal-content .actions {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+  margin-top: 6px;
+}
+
+/* Botones */
+.modal-content button {
+  padding: 10px 14px;
+  border-radius: 6px;
+  border: 1px solid #cfcfcf;
+  background: #f3f4f6;
+  cursor: pointer;
+}
+
+/* Botón principal (Guardar) */
+.modal-content button[type="submit"] {
+  background: #06b6d4;
+  color: #fff;
+  border: none;
+  font-weight: 600;
+}
+
+/* Botón cancelar */
+.modal-content button#cerrar {
+  background: transparent;
+  color: #374151;
+  border: 1px solid #e5e7eb;
+}
+
+
+

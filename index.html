@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TALLER</title>
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+    <header>
+        <div>
+            <h1>Mi Tiendita</h1>
+            <p>Alejandro Solano Duran - Daniel Vargas</p>
+            <p>Carrito simple — agrega, edita y elimina productos</p>
+        </div>
+        <div>
+            <small>Ejemplo local</small>
+        </div>
+    </header>
+
+    <main class="app">
+
+    <div class="agre">
+        <h1>CARRITO 🛒</h1>
+
+        <!-- BOTON -->
+        <button id="btnNuevo">
+            + Nuevo producto
+        </button>
+
+
+        <!-- CONTENEDOR DE TARJETAS -->
+        <div class="container" id="tbody"></div>
+
+    </div>
+
+    </main>
+
+
+
+    <!-- MODAL -->
+    <div id="modal" class="modal">
+
+        <div class="modal-content">
+
+            <h2>PRODUCTO</h2>
+
+            <form id="form">
+
+                <input 
+                    type="text" 
+                    id="nombre" 
+                    placeholder="Nombre" 
+                    required
+                >
+
+                <input 
+                    type="text" 
+                    id="precio" 
+                    placeholder="Precio" 
+                    required
+                >
+
+                <input 
+                    type="text" 
+                    id="descripcion" 
+                    placeholder="Descripcion" 
+                    required
+                >
+
+                <hr>
+
+                <p>Seleccione la imagen de su producto:</p>
+
+                <input 
+                    type="file" 
+                    id="imagen" 
+                    required
+                >
+
+                <hr>
+
+                <button type="submit">
+                    Guardar
+                </button>
+
+                <button type="button" id="cerrar">
+                    Cancelar
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>
